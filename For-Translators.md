@@ -10,23 +10,29 @@ This guide assumes you are using r2modman or Thunderstore Mod Manager.
 
 # Creating a new language
 1. Launch the game
-2. Go to Settings > Mods > Localyssation
-3. Enable `Create Default Language Files On Load` and apply the settings
-4. Restart the game, then close it
-5. Go to the `TheMysticSword-Localyssation` folder you created during installation. You should see a new folder called `defaultLanguage` inside of it. Copy it into the `plugins` folder, and rename it to anything you want.
-6. Open the folder you just renamed. This will be **your language**'s folder.
-7. Open `localyssationLanguage.json` with any text editor and change the following values in such ways:
+2. Go to mod settings (Settings > Mods > Localyssation)
+3. Enable `Translator Mode` and apply the settings
+4. Restart the game
+5. Go to mod settings again, and make sure that Translator Mode is on, and that new options have appeared
+6. Close the game
+7. Go to the `TheMysticSword-Localyssation` folder you created during installation. You should see a new folder called `defaultLanguage` inside of it. Copy it into the `plugins` folder, and rename it to anything you want.
+8. Open the folder you just renamed. This will be **your language**'s folder.
+9. Open `localyssationLanguage.json` with any text editor and change the following values in such ways:
     * `code` - every language must have a unique code. A good format to follow is the IETF language tag standard (`en-US`, `en-GB`, `es-419`, `ru-RU`, etc.)
     * `name` - the name of the language that will be displayed inside the game
     * `autoShrinkOverflowingText` - set to `true` only if you want the mod to attempt to automatically shrink text if it overflows. Experimental feature, not guaranteed to help all the time.
-8. Open `strings.tsv` in a table editor, or in any text editor:
+10. Open `strings.tsv` in a table editor, or in any text editor:
     * The values under the `key` column should NOT be changed
     * The values under the `value` are the translated strings of text that will show up in the game when your language is selected. You can change those.
-9. Open the game
-10. Go to Settings > Mods > Localyssation and select your new language
+11. Open the game
+12. Go to Settings > Mods > Localyssation and select your new language
 
 # Tips
-* Set a Reload Language Keybind in the mod settings to instantly reload text inside the game without having to restart it every time you make a change in your files
+* Use the Translator Mode options to make the process of creating a translation more convenient:
+    * **Create Default Language Files On Load** can be turned off after you've created the default language files once. When this option is on, it will create the files on **every** game load, which slows down the loading times.
+    * **Reload Language Keybind** allows you to reload your language files inside the game, without having to relaunch it. Use it to test your translation changes instantly! (This might not work properly on certain text, such as dialogue lines, popup text notifications, chat messages, etc.)
+    * **Add Missing Keys to Current Language** finds every default language string that is missing in your current language, and saves it to your language's file. You can use this to easily add new strings that got added after a mod update.
+    * **Log Untranslated Strings** will print every string that is not changed from its original value in the BepInEx log console and the `LogOutput.log` file (can be found in the `BepInEx` folder; click "Browse profile folder" in r2modman settings to find it)
 * You can wrap your translated text in special tags to achieve certain things:
     * `<firstupper>` - the first letter of the string inside this tag will be changed to the uppercase variant
         * Example: `slime <firstupper>diva</firstupper>` will be changed into `slime Diva`
