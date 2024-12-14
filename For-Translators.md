@@ -5,8 +5,8 @@ This guide assumes you are using r2modman or Thunderstore Mod Manager.
     * BepInEx: https://thunderstore.io/c/atlyss/p/BepInEx/BepInExPack/
     * EasySettings: https://thunderstore.io/c/atlyss/p/Nessie/EasySettings/
 2. Download the latest version zip from the Releases page: https://github.com/TheMysticSword/Localyssation/releases
-    * Make sure to download **Localyssation.zip** and NOT the source code
-3. Go to your **mod manager's settings**, then select **Browse profile folder**, go to `BepInEx\plugins\`, create a new folder called `TheMysticSword-Localyssation` and unzip everything from Localyssation.zip into that new folder
+    * Make sure to download **TheMysticSword-Localyssation.zip** and NOT the source code
+3. Go to your **mod manager's settings**, then select **Browse profile folder**, go to `BepInEx\plugins\`, create a new folder called `TheMysticSword-Localyssation` and unzip everything from TheMysticSword-Localyssation.zip into that new folder
 
 # Creating a new language
 1. Launch the game
