@@ -42,8 +42,8 @@ This guide assumes you are using r2modman or Thunderstore Mod Manager.
         * Example: `Slime <scale=0.8>Diva</scale>` will resize the word "Diva" to 80% of its original size
         * This is particularly useful for shrinking text that otherwise wouldn't fit in the UI
 * Some strings support optional variants for translation flexibility, formatted as `<key>_VARIANT_<variant name>`:
-    * Player classes' `NAME` string can have a `SKILLS` variant, used for the Skills tab menu for class-specific skill tabs and skillbooks
-        * Example usage: `PLAYER_CLASS_FIGHTER_NAME_VARIANT_SKILLS = of a fighter` and `TAB_MENU_CELL_SKILLS_CLASS_HEADER = Skillbook {0}` will produce "Skillbook of a fighter" instead of "Fighter Skillbook"
+    * Player classes' `NAME` string can have a `SKILLS_OF` variant, used for the Skills tab menu for class-specific skill tabs and skillbooks
+        * Example usage: `PLAYER_CLASS_FIGHTER_NAME_VARIANT_SKILLS_OF = of a fighter` and `TAB_MENU_CELL_SKILLS_CLASS_HEADER = Skillbook {0}` will produce "Skillbook of a fighter" instead of "Fighter Skillbook"
     * Creeps' `NAME` string can have an optional `MANY` variant, used whenever an enemy's name must be in plural
         * Example usage: `CREEP_SLIME_DIVA_NAME_VARIANT_MANY = Slime Divas` and `FORMAT_QUEST_PROGRESS_CREEPS_KILLED = {0} slain` will produce "Slime Divas slain"
         * You can also add your own `<number>` variants if plural names are different on your language at specific numbers, e.g. `CREEP_SLIME_DIVA_NAME_VARIANT_4`
